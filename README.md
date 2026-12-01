@@ -26,6 +26,7 @@ Aplicación Android independiente con dos Activities, desarrollada en Kotlin y X
 `com.example.formulariocontacto`
 ## Activity 1
 <img width="384" height="801" alt="AdobeExpressPhotos_7cc70ab85c5b41b39dea0d8cce0088bb_CopyEdited" src="https://github.com/user-attachments/assets/746194c7-7604-4365-9e9c-38d9f9d12c05" />
+
 ## Activity 2
 <img width="398" height="814" alt="AdobeExpressPhotos_7a62c4e4b7c44d6e9e7c1700becdfd3a_CopyEdited" src="https://github.com/user-attachments/assets/57c32339-3df8-4aef-865a-3fca4935a676" />
 
