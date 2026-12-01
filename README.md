@@ -30,4 +30,7 @@ Aplicación Android independiente con dos Activities, desarrollada en Kotlin y X
 ## Activity 2
 <img width="398" height="814" alt="AdobeExpressPhotos_7a62c4e4b7c44d6e9e7c1700becdfd3a_CopyEdited" src="https://github.com/user-attachments/assets/57c32339-3df8-4aef-865a-3fca4935a676" />
 
+<img width="423" height="820" alt="image" src="https://github.com/user-attachments/assets/c4acbe89-d3ec-4c71-ab4d-ad0bbebbc01d" />
+
+
 
