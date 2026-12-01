@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color primary
+color primary_dark
+color screen_background
+color secondary
+color text_primary
+id btnEditar
+id btnSiguiente
+id etDescripcion
+id etEmail
+id etFecha
+id etNombre
+id etTelefono
+id tilDescripcion
+id tilEmail
+id tilFecha
+id tilNombre
+id tilTelefono
+id tvDescripcion
+id tvEmail
+id tvFecha
+id tvNombre
+id tvTelefono
+layout activity_confirmacion
+layout activity_main
+style Theme.FormularioContacto

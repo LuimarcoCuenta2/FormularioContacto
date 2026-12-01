@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/screen_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Confirma tus datos"
+            android:textColor="@color/text_primary"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="22dp"
+            android:text="Verifica que la información sea correcta."
+            android:textColor="#68758A"
+            android:textSize="14sp" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#E1E7F0"
+            app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nombre completo" android:textColor="#68758A" android:textSize="12sp" />
+                <TextView android:id="@+id/tvNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="18dp" android:textColor="@color/text_primary" android:textSize="17sp" android:textStyle="bold" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Fecha de nacimiento" android:textColor="#68758A" android:textSize="12sp" />
+                <TextView android:id="@+id/tvFecha" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="18dp" android:textColor="@color/text_primary" android:textSize="16sp" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Teléfono" android:textColor="#68758A" android:textSize="12sp" />
+                <TextView android:id="@+id/tvTelefono" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="18dp" android:textColor="@color/text_primary" android:textSize="16sp" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Correo electrónico" android:textColor="#68758A" android:textSize="12sp" />
+                <TextView android:id="@+id/tvEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="18dp" android:textColor="@color/text_primary" android:textSize="16sp" />
+
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Descripción del contacto" android:textColor="#68758A" android:textSize="12sp" />
+                <TextView android:id="@+id/tvDescripcion" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="16sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnEditar"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="24dp"
+            android:text="Editar datos"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:cornerRadius="14dp" />
+    </LinearLayout>
+</ScrollView>

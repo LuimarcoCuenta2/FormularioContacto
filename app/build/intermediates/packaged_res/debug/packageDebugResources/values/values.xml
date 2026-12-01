@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2457A7</color>
+    <color name="primary_dark">#173B75</color>
+    <color name="screen_background">#F5F7FB</color>
+    <color name="secondary">#E58B32</color>
+    <color name="text_primary">#17243A</color>
+    <style name="Theme.FormularioContacto" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/screen_background</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">@color/screen_background</item>
+    </style>
+</resources>
