@@ -1,5 +1,5 @@
 # FormularioContacto
-
+## el código está en la rama de master
 Aplicación Android independiente con dos Activities, desarrollada en Kotlin y XML usando Material Components.
 
 ## Funcionalidades
